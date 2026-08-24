@@ -1,0 +1,4 @@
+interface:
+  display_name: "星座活动资源位制作"
+  short_description: "按需求文档、固定翻译表和Figma逐国制作星座活动资源位"
+  default_prompt: "使用 $zodiac-activity-resource-slots 根据本次需求文档和 Figma 链接制作全部国家的星座活动资源位。"

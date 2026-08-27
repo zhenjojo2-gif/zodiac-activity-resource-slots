@@ -8,9 +8,9 @@
 - `{CC}/礼物面板banner-彩蛋礼物`
 - `{CC}/Chatroom banner`
 - `{CC}/弹窗`
-- `live banner-{cc}`
+- `{CC}/live banner`
 
-其中 `{CC}` 使用大写国家代码，`{cc}` 使用小写国家代码。若本次需求新增资源位，名称以本次 Figma 中对应生产画板的名称为准，并在台账中记录。
+其中 `{CC}` 使用大写国家代码。Live banner 也必须进入对应国家命名空间，不使用 `live banner-{cc}` 旧格式。若本次需求新增资源位，名称以本次 Figma 中对应生产画板的名称为准，并在台账中记录。
 
 ## 当前基线尺寸
 
@@ -34,8 +34,8 @@
 │   ├── 礼物面板banner-常规礼物.png
 │   ├── 礼物面板banner-彩蛋礼物.png
 │   ├── Chatroom banner.png
-│   └── 弹窗.png
-├── live banner-cc.png
+│   ├── 弹窗.png
+│   └── live banner.png
 ├── rewards/
 │   └── <square-transparent-reward>.png
 ├── resource-ledger.json
@@ -50,9 +50,17 @@
 
 不要默认所有国家数量相同。导出后逐项对照需求台账，缺一张即为未完成。
 
+## 交付物一致性
+
+- 以需求台账为清单，逐项比对 Figma 画板名、本地导出路径、`resource-ledger.json`、`QA-REPORT.md` 和 ZIP 条目；六处必须一一对应。
+- 改名或修正规则时，删除旧路径下的同一资源位，不保留“新旧两套都能找到”的模糊状态。
+- `QA-REPORT.md` 必须反映实际检查结果。Figma 未写入、PNG 未重新导出或 ZIP 未重建时，对应项仍为 `pending`，不得提前写成通过。
+- ZIP 创建后必须做完整性测试，并确认 ZIP 中没有本地导出目录之外的过期文件。
+
 ## 单图 QA
 
 - 文件名与 Figma 画板名、国家代码规则一致。
+- Live banner 的 Figma 画板名为 `{CC}/live banner`，本地导出为 `CC/live banner.png`；不得残留 `live banner-{cc}` 旧名称或根目录文件。
 - PNG 像素尺寸与当期 Figma 导出设置一致。
 - 星座名称、日期、按钮、数量、抽数和全部正文来自正确国家的正式翻译。
 - 文案无截断、溢出、异常挤压或遮挡。

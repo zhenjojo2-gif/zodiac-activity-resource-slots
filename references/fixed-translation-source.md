@@ -46,7 +46,7 @@
 | TR | `Tıkla` |
 | JP | `チェック` |
 | FR | `Vérifier` |
-| MX | `Controlar` |
+| MX | `Ver` |
 | MY | `Semak` |
 | TH | `ตรวจสอบ` |
 | DE | `Überprüfen` |
